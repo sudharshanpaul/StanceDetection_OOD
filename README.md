@@ -124,7 +124,12 @@ Model evaluation results are stored in the `Datasets/` directory:
 
 See `requirements.txt` for complete dependencies.
 
+## Team
 
+- **Sudharshan Paul**
+- **Madhulatha**
+- **Rakesh Babu**
+- **Hemanth**
 
 ## Contributing
 
